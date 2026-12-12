@@ -1,85 +1,41 @@
-<h1 align="center">Hi 👋, I'm Akshay Kumar Sharma</h1>
-<h3 align="center">🚀 Full Stack Developer | India</h3>
+![Hi, I’m Akshay Kumar Sharma — Full Stack Developer in India](assets/header.svg)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=akshay-sharma062&label=Profile%20Views&color=brightgreen&style=flat" />
+  <a href="https://akshay-ku-sharma.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-63f8c6?style=for-the-badge&amp;logo=netlify&amp;logoColor=0c1424"></a>
+  <a href="https://linkedin.com/in/akshay-sharma-1a7855253"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2467ad?style=for-the-badge"></a>
+  <a href="mailto:akshay.ku.sharma.062@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-af8bff?style=for-the-badge&amp;logo=gmail&amp;logoColor=0c1424"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=akshay-sharma062&amp;label=Views&amp;color=14685c&amp;style=for-the-badge">
 </p>
 
----
+I build web apps with React, Next.js and Node.js. When I’m away from the editor, you’ll probably find me gaming. 🎮
 
-## 👨‍💻 About Me
+### My tech stack
 
-* 🌐 Portfolio: https://akshay-ku-sharma.netlify.app/
-* 📧 Email: [akshay.ku.sharma.062@gmail.com](mailto:akshay.ku.sharma.062@gmail.com)
-* ⚡ Fun fact: Gaming 🎮
+![HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Express, MongoDB, MySQL, Python, Java, C++, Git, Linux and Postman](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,mysql,python,java,cpp,git,linux,postman&perline=9&theme=dark)
 
----
+### Contribution graph
 
-## 🌐 Connect with Me
+![Animated snake moving across my GitHub contribution calendar](assets/activity.svg)
+
+### GitHub stats
 
 <p align="center">
-<a href="https://linkedin.com/in/akshay-sharma-1a7855253" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
+  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=akshay-sharma062&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshay-sharma062&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages">
 </p>
-
----
-
-## 🛠️ Tech Stack
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,python,java,cpp,git,linux,tailwind,postman" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=akshay-sharma062&amp;theme=tokyonight&amp;hide_border=true" alt="Current and longest GitHub streaks">
 </p>
 
----
+<details>
+<summary>🏆 Achievements, developer quote and a GIF</summary>
 
-## 🏆 GitHub Achievements
+![GitHub trophies](https://github-profile-trophy.vercel.app/?username=akshay-sharma062&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4)
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akshay-sharma062&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
-</p>
+![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
----
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="300" alt="Coding GIF">
 
-## 📊 GitHub Stats
+</details>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshay-sharma062&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshay-sharma062&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=akshay-sharma062&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/akshay-sharma062/akshay-sharma062/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-## ✨ Developer Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-</p>
-
----
-
-## 🚀 Fun Add-on
-
-<p align="center">
-  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="300"/>
-</p>
-
----
-
-⭐ From [Akshay Sharma](https://github.com/akshay-sharma062)
+[Akshay Sharma](https://github.com/akshay-sharma062) · [akshay.ku.sharma.062@gmail.com](mailto:akshay.ku.sharma.062@gmail.com)
