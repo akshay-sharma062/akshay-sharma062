@@ -45,7 +45,7 @@
   <!-- Summary Stat Pills (Top Right) -->
   <g transform="translate(612, 21)">
     <rect x="0" y="0" width="102" height="24" rx="12" fill="#0f233a" stroke="#63f8c6" stroke-opacity="0.45"/>
-    <text x="51" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#63f8c6">168 total</text>
+    <text x="51" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#63f8c6">169 total</text>
   </g>
   <g transform="translate(722, 21)">
     <rect x="0" y="0" width="96" height="24" rx="12" fill="#1b1840" stroke="#af8bff" stroke-opacity="0.48"/>
@@ -64,7 +64,7 @@
 <g class=""><polygon points="798.7,145.0 807.1,148.6 807.1,164.6 798.7,161.0" fill="#0d4a43"/><polygon points="807.1,148.6 815.5,145.0 815.5,161.0 807.1,164.6" fill="#08332f"/><polygon points="807.1,141.4 815.5,145.0 807.1,148.6 798.7,145.0" fill="#166f62"/></g>
 <g class=""><polygon points="815.9,164.2 824.3,167.7 824.3,172.7 815.9,169.2" fill="#0d1628"/><polygon points="824.3,167.7 832.7,164.2 832.7,169.2 824.3,172.7" fill="#09101f"/><polygon points="824.3,160.6 832.7,164.2 824.3,167.7 815.9,164.2" fill="#17253e"/></g>
 <g class="bar-high" style="animation-delay:2.15s"><polygon points="833.1,135.3 841.5,138.9 841.5,180.9 833.1,177.3" fill="#2ba885"/><polygon points="841.5,138.9 849.9,135.3 849.9,177.3 841.5,180.9" fill="#196f59"/><polygon points="841.5,131.7 849.9,135.3 841.5,138.9 833.1,135.3" fill="#63f8c6"/></g>
-<g class=""><polygon points="850.3,169.5 858.7,173.0 858.7,189.0 850.3,185.5" fill="#0d4a43"/><polygon points="858.7,173.0 867.1,169.5 867.1,185.5 858.7,189.0" fill="#08332f"/><polygon points="858.7,165.9 867.1,169.5 858.7,173.0 850.3,169.5" fill="#166f62"/></g>
+<g class=""><polygon points="850.3,157.5 858.7,161.0 858.7,189.0 850.3,185.5" fill="#18886d"/><polygon points="858.7,161.0 867.1,157.5 867.1,185.5 858.7,189.0" fill="#105c4a"/><polygon points="858.7,153.9 867.1,157.5 858.7,161.0 850.3,157.5" fill="#2cc89e"/></g>
 <g class=""><polygon points="730.6,134.1 739.0,137.7 739.0,142.7 730.6,139.1" fill="#0d1628"/><polygon points="739.0,137.7 747.4,134.1 747.4,139.1 739.0,142.7" fill="#09101f"/><polygon points="739.0,130.5 747.4,134.1 739.0,137.7 730.6,134.1" fill="#17253e"/></g>
 <g class="bar-peak" style="animation-delay:1.79s"><polygon points="747.8,89.3 756.2,92.8 756.2,150.8 747.8,147.3" fill="#7c3aed"/><polygon points="756.2,92.8 764.6,89.3 764.6,147.3 756.2,150.8" fill="#4c1d95"/><polygon points="756.2,85.7 764.6,89.3 756.2,92.8 747.8,89.3" fill="#c4b5fd" stroke="#f5f3ff" stroke-width="0.6"/></g>
 <g class=""><polygon points="765.0,127.4 773.4,131.0 773.4,159.0 765.0,155.4" fill="#18886d"/><polygon points="773.4,131.0 781.8,127.4 781.8,155.4 773.4,159.0" fill="#105c4a"/><polygon points="773.4,123.8 781.8,127.4 773.4,131.0 765.0,127.4" fill="#2cc89e"/></g>
