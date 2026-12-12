@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Akshay Kumar Sharma - Full Stack Developer in India - Animated 3D Banner">
+  <title>Akshay Kumar Sharma — Full Stack Developer · India</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#11102a"/>
+    </linearGradient>
+
+    <radialGradient id="glowMint" cx="18%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#14685c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="82%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#af8bff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#4e2a84" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="padGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#af8bff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="floorFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#63f8c6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="60%" stop-color="#dffcf3"/>
+      <stop offset="100%" stop-color="#dcd0ff"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#63f8c6"/>
+      <stop offset="60%" stop-color="#af8bff"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7fffd4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22577a"/>
+      <stop offset="100%" stop-color="#0f233f"/>
+    </linearGradient>
+
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e2e8c"/>
+      <stop offset="100%" stop-color="#19163a"/>
+    </linearGradient>
+
+    <linearGradient id="padFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e355b"/>
+      <stop offset="100%" stop-color="#13223e"/>
+    </linearGradient>
+
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect width="960" height="320" rx="22"/>
+    </clipPath>
+
+    <clipPath id="floorClip">
+      <rect x="0" y="205" width="960" height="115"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes floatMain {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-13px); }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(6deg); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(-4px) rotate(0deg); }
+      50% { transform: translateY(9px) rotate(-7deg); }
+    }
+    @keyframes floatC {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-16px); }
+    }
+    @keyframes shadowScale {
+      0%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(0.8); opacity: 0.28; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.75); opacity: 0.7; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+    @keyframes beamSlide {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(520px); }
+    }
+    @keyframes gridMove {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(24px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes spinDash {
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .rig-float { animation: floatMain 4.2s ease-in-out infinite; }
+    .cube-a { animation: floatA 5.1s ease-in-out infinite; transform-origin: 650px 72px; }
+    .cube-b { animation: floatB 4.6s ease-in-out infinite; transform-origin: 896px 86px; }
+    .cube-c { animation: floatC 3.8s ease-in-out infinite; }
+    .rig-shadow { animation: shadowScale 4.2s ease-in-out infinite; transform-origin: 765px 258px; }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    .ring-pulse { animation: pulseRing 3s ease-out infinite; transform-origin: 765px 258px; }
+    .ring-pulse-2 { animation: pulseRing 3s ease-out 1.5s infinite; transform-origin: 765px 258px; }
+    .beam { animation: beamSlide 3.8s ease-in-out infinite; }
+    .grid-anim { animation: gridMove 2.2s linear infinite; }
+    .orbit { stroke-dasharray: 22 18; animation: spinDash 4.5s linear infinite; }
+    .orbit-rev { stroke-dasharray: 14 26; animation: spinDash 6s linear infinite reverse; }
+    .tw1 { animation: twinkle 2.8s ease-in-out infinite; }
+    .tw2 { animation: twinkle 3.6s ease-in-out 0.9s infinite; }
+    .tw3 { animation: twinkle 2.4s ease-in-out 1.6s infinite; }
+    .dot-p { animation: dotPulse 2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .rig-float, .cube-a, .cube-b, .cube-c, .rig-shadow, .cursor,
+      .ring-pulse, .ring-pulse-2, .beam, .grid-anim, .orbit, .orbit-rev,
+      .tw1, .tw2, .tw3, .dot-p { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="960" height="320" fill="url(#bgGrad)"/>
+    <rect width="960" height="320" fill="url(#glowMint)"/>
+    <rect width="960" height="320" fill="url(#glowViolet)"/>
+
+    <!-- Starfield -->
+    <g fill="#e6f4ff">
+      <circle class="tw1" cx="72" cy="44" r="1.4"/>
+      <circle class="tw2" cx="188" cy="28" r="1.1"/>
+      <circle class="tw3" cx="312" cy="52" r="1.5"/>
+      <circle class="tw1" cx="445" cy="26" r="1.2"/>
+      <circle class="tw2" cx="556" cy="58" r="1.6"/>
+      <circle class="tw3" cx="614" cy="24" r="1.1"/>
+      <circle class="tw1" cx="710" cy="36" r="1.3"/>
+      <circle class="tw2" cx="842" cy="48" r="1.5"/>
+      <circle class="tw3" cx="922" cy="30" r="1.2"/>
+      <circle class="tw2" cx="94" cy="186" r="1.2"/>
+      <circle class="tw1" cx="534" cy="148" r="1.3"/>
+      <circle class="tw3" cx="916" cy="170" r="1.1"/>
+    </g>
+
+    <!-- 3D Perspective Synthwave Floor Grid -->
+    <g clip-path="url(#floorClip)" opacity="0.58">
+      <!-- Radial perspective lines vanishing to (480, 120) -->
+      <g stroke="url(#floorFade)" stroke-width="1">
+        <line x1="480" y1="120" x2="-240" y2="320"/>
+        <line x1="480" y1="120" x2="-60" y2="320"/>
+        <line x1="480" y1="120" x2="90" y2="320"/>
+        <line x1="480" y1="120" x2="210" y2="320"/>
+        <line x1="480" y1="120" x2="315" y2="320"/>
+        <line x1="480" y1="120" x2="405" y2="320"/>
+        <line x1="480" y1="120" x2="480" y2="320"/>
+        <line x1="480" y1="120" x2="555" y2="320"/>
+        <line x1="480" y1="120" x2="645" y2="320"/>
+        <line x1="480" y1="120" x2="750" y2="320"/>
+        <line x1="480" y1="120" x2="870" y2="320"/>
+        <line x1="480" y1="120" x2="1020" y2="320"/>
+        <line x1="480" y1="120" x2="1200" y2="320"/>
+      </g>
+      <!-- Scrolling horizontal depth lines -->
+      <g class="grid-anim" stroke="#63f8c6" stroke-opacity="0.22" stroke-width="1">
+        <line x1="0" y1="205" x2="960" y2="205"/>
+        <line x1="0" y1="229" x2="960" y2="229"/>
+        <line x1="0" y1="253" x2="960" y2="253"/>
+        <line x1="0" y1="277" x2="960" y2="277"/>
+        <line x1="0" y1="301" x2="960" y2="301"/>
+        <line x1="0" y1="325" x2="960" y2="325"/>
+      </g>
+    </g>
+
+    <!-- Soft Horizon Line -->
+    <line x1="0" y1="205" x2="960" y2="205" stroke="url(#beamGrad)" stroke-width="1.2" opacity="0.45"/>
+
+    <!-- LEFT SECTION: 3D Extruded Typography & Terminal Prompt -->
+    <g transform="translate(46, 0)">
+      <!-- Terminal Pill -->
+      <g transform="translate(0, 52)">
+        <rect x="0" y="0" width="236" height="32" rx="16" fill="#0d1b33" stroke="#63f8c6" stroke-opacity="0.45" stroke-width="1"/>
+        <circle class="dot-p" cx="16" cy="16" r="4" fill="#63f8c6"/>
+        <text x="29" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8fffe0">~/akshay $ whoami</text>
+        <rect class="cursor" x="172" y="9" width="7" height="14" rx="1" fill="#63f8c6"/>
+      </g>
+
+      <!-- 3D Extruded Name (Stacked layers for crisp isometric depth) -->
+      <g font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="47" letter-spacing="-1.5">
+        <text x="6" y="150" fill="#17143b" opacity="0.9">Akshay Kumar Sharma</text>
+        <text x="4.5" y="148.5" fill="#2d2063" opacity="0.85">Akshay Kumar Sharma</text>
+        <text x="3" y="147" fill="#5237a8" opacity="0.85">Akshay Kumar Sharma</text>
+        <text x="1.5" y="145.5" fill="#1c7c77" opacity="0.9">Akshay Kumar Sharma</text>
+        <text x="0" y="144" fill="url(#nameGrad)">Akshay Kumar Sharma</text>
+      </g>
+
+      <!-- Animated Energy Underline -->
+      <g transform="translate(0, 162)">
+        <rect x="0" y="0" width="490" height="3" rx="2" fill="#1a2a47"/>
+        <g clip-path="url(#cardClip)">
+          <rect class="beam" x="0" y="0" width="210" height="3" rx="2" fill="url(#beamGrad)" filter="url(#neon)"/>
+        </g>
+      </g>
+
+      <!-- Role & Location Subtitle -->
+      <text x="2" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" fill="#c7d8f5" font-weight="600">
+        Full Stack Developer <tspan fill="#af8bff">/</tspan> <tspan fill="#63f8c6">India</tspan> <tspan fill="#7a93bc">·</tspan> Gamer
+      </text>
+
+      <!-- Floating 3D Mini Info Chips -->
+      <g transform="translate(0, 224)">
+        <!-- Chip 1 -->
+        <g transform="translate(0, 0)">
+          <rect x="3" y="4" width="132" height="30" rx="8" fill="#071122"/>
+          <rect x="0" y="0" width="132" height="30" rx="8" fill="#10213d" stroke="#63f8c6" stroke-opacity="0.45"/>
+          <text x="66" y="20" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#63f8c6">REACT · NEXT.JS</text>
+        </g>
+        <!-- Chip 2 -->
+        <g transform="translate(144, 0)">
+          <rect x="3" y="4" width="126" height="30" rx="8" fill="#071122"/>
+          <rect x="0" y="0" width="126" height="30" rx="8" fill="#161b3a" stroke="#af8bff" stroke-opacity="0.5"/>
+          <text x="63" y="20" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#cbb2ff">NODE · EXPRESS</text>
+        </g>
+        <!-- Chip 3 -->
+        <g transform="translate(282, 0)">
+          <rect x="3" y="4" width="114" height="30" rx="8" fill="#071122"/>
+          <rect x="0" y="0" width="114" height="30" rx="8" fill="#0e2238" stroke="#38bdf8" stroke-opacity="0.5"/>
+          <text x="57" y="20" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#7dd3fc">3D PROFILE</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- RIGHT SECTION: 3D Holographic Floating Controller & Isometric Cubes -->
+    <!-- Hologram Projector Base -->
+    <ellipse cx="765" cy="258" rx="110" ry="25" fill="url(#padGlow)"/>
+    <ellipse class="ring-pulse" cx="765" cy="258" rx="76" ry="17" fill="none" stroke="#63f8c6" stroke-width="1.6"/>
+    <ellipse class="ring-pulse-2" cx="765" cy="258" rx="76" ry="17" fill="none" stroke="#af8bff" stroke-width="1.6"/>
+    <ellipse cx="765" cy="258" rx="52" ry="11" fill="none" stroke="#63f8c6" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Dynamic shadow under floating rig -->
+    <ellipse class="rig-shadow" cx="765" cy="258" rx="58" ry="12" fill="#02050c"/>
+
+    <!-- Floating Small 3D Isometric Cube A (Top-Left of Rig) -->
+    <g class="cube-a">
+      <g transform="translate(632, 62)">
+        <polygon points="18,0 36,10 18,20 0,10" fill="url(#cubeTop)"/>
+        <polygon points="0,10 18,20 18,40 0,30" fill="url(#cubeLeft)"/>
+        <polygon points="36,10 18,20 18,40 36,30" fill="url(#cubeRight)"/>
+        <polyline points="0,10 18,20 36,10" fill="none" stroke="#e0fff5" stroke-width="1" opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- Floating Small 3D Isometric Cube B (Top-Right of Rig) -->
+    <g class="cube-b">
+      <g transform="translate(882, 74)">
+        <polygon points="14,0 28,8 14,16 0,8" fill="#c7adff"/>
+        <polygon points="0,8 14,16 14,32 0,24" fill="#46287c"/>
+        <polygon points="28,8 14,16 14,32 28,24" fill="#231947"/>
+        <polyline points="0,8 14,16 28,8" fill="none" stroke="#f2ebff" stroke-width="1" opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- Floating Diamond Shard C (Bottom-Right) -->
+    <g class="cube-c">
+      <g transform="translate(886, 206)">
+        <polygon points="10,0 20,14 10,28 0,14" fill="#38bdf8" fill-opacity="0.85"/>
+        <polygon points="10,0 20,14 10,14" fill="#b8ecff" fill-opacity="0.9"/>
+        <polygon points="10,28 0,14 10,14" fill="#0f3c66"/>
+      </g>
+    </g>
+
+    <!-- Orbital Energy Rings around main rig -->
+    <ellipse class="orbit" cx="765" cy="148" rx="126" ry="38" fill="none" stroke="#63f8c6" stroke-opacity="0.45" stroke-width="1.4" transform="rotate(-14 765 148)"/>
+    <ellipse class="orbit-rev" cx="765" cy="148" rx="112" ry="30" fill="none" stroke="#af8bff" stroke-opacity="0.5" stroke-width="1.2" transform="rotate(18 765 148)"/>
+
+    <!-- Main Floating 3D Extruded Game Controller Rig -->
+    <g class="rig-float" filter="url(#softGlow)">
+      <!-- Extruded 3D Back Depth Layer -->
+      <path d="M676 184 L695 103 Q701 76 733 87 L751 94 H804 L822 87 Q854 76 860 103 L879 184 Q883 214 857 204 L818 170 H737 L698 204 Q672 214 676 184 Z"
+            fill="#0c1530" stroke="#4e2e8c" stroke-width="2" transform="translate(0, 12)"/>
+      <path d="M676 184 L695 103 Q701 76 733 87 L751 94 H804 L822 87 Q854 76 860 103 L879 184 Q883 214 857 204 L818 170 H737 L698 204 Q672 214 676 184 Z"
+            fill="#14234a" transform="translate(0, 6)"/>
+
+      <!-- Front 3D Controller Shell -->
+      <path d="M676 184 L695 103 Q701 76 733 87 L751 94 H804 L822 87 Q854 76 860 103 L879 184 Q883 214 857 204 L818 170 H737 L698 204 Q672 214 676 184 Z"
+            fill="url(#padFace)" stroke="url(#borderGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+
+      <!-- Specular Top Bevel Highlight -->
+      <path d="M708 94 Q720 82 738 89 L754 96 H801 L817 89 Q835 82 847 94"
+            fill="none" stroke="#c8fff0" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
+
+      <!-- 3D D-Pad with shadow -->
+      <path d="M713 130 H749 M731 112 V148" stroke="#091326" stroke-width="12" stroke-linecap="round" transform="translate(0, 3)"/>
+      <path d="M713 130 H749 M731 112 V148" stroke="#63f8c6" stroke-width="10" stroke-linecap="round"/>
+
+      <!-- 3D Action Buttons -->
+      <circle cx="822" cy="136" r="8.5" fill="#091326"/>
+      <circle cx="822" cy="133" r="8" fill="#af8bff"/>
+      <circle cx="819.5" cy="130.5" r="2.2" fill="#f1e9ff" opacity="0.8"/>
+
+      <circle cx="841" cy="118" r="8.5" fill="#091326"/>
+      <circle cx="841" cy="115" r="8" fill="#63f8c6"/>
+      <circle cx="838.5" cy="112.5" r="2.2" fill="#e6fff6" opacity="0.85"/>
+
+      <!-- Glowing Central Code Core -->
+      <rect x="752" y="113" width="52" height="32" rx="8" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.2"/>
+      <text x="778" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="800" font-size="16" fill="#63f8c6">&lt;/&gt;</text>
+
+      <!-- Mini glowing analog sticks -->
+      <circle cx="755" cy="158" r="7" fill="#0d1b33" stroke="#63f8c6" stroke-opacity="0.4" stroke-width="1.2"/>
+      <circle cx="801" cy="158" r="7" fill="#0d1b33" stroke="#af8bff" stroke-opacity="0.45" stroke-width="1.2"/>
+    </g>
+
+    <!-- Floating Corner Tag -->
+    <g transform="translate(814, 24)">
+      <rect x="0" y="0" width="114" height="24" rx="12" fill="#0d1b33" stroke="#af8bff" stroke-opacity="0.45"/>
+      <circle class="dot-p" cx="14" cy="12" r="3.5" fill="#63f8c6"/>
+      <text x="24" y="16" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#d9c9ff">ONLINE · 3D</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Neon Border -->
+  <rect x="1" y="1" width="958" height="318" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" stroke-opacity="0.65"/>
+</svg>
+

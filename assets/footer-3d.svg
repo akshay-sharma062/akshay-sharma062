@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="108" viewBox="0 0 960 108" role="img" aria-label="Footer divider for Akshay Kumar Sharma">
+  <title>Thanks for visiting — Akshay Kumar Sharma</title>
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="50%" stop-color="#0c1528"/>
+      <stop offset="100%" stop-color="#141031"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#63f8c6"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="75%" stop-color="#af8bff"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ftBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes waveShift {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+    .wave { animation: waveShift 6s ease-in-out infinite; }
+    .pdot { animation: pulseDot 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .wave, .pdot { animation: none; }
+    }
+  </style>
+
+  <rect width="960" height="108" rx="18" fill="url(#ftBg)" stroke="url(#ftBorder)" stroke-width="1.2"/>
+
+  <!-- Subtle Animated 3D Wave Paths -->
+  <g class="wave" opacity="0.42">
+    <path d="M-20 82 Q120 48 260 82 T540 82 T820 82 T1020 82" fill="none" stroke="#63f8c6" stroke-width="1.4"/>
+    <path d="M-20 88 Q150 56 310 88 T630 88 T950 88 T1060 88" fill="none" stroke="#af8bff" stroke-width="1.1"/>
+  </g>
+
+  <!-- Glowing Horizon Beam -->
+  <line x1="60" y1="22" x2="900" y2="22" stroke="url(#ftLine)" stroke-width="1.5"/>
+
+  <!-- Center Text -->
+  <text x="480" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f3f7ff">
+    Let’s build something fast, clean &amp; unforgettable.
+  </text>
+  <text x="480" y="76" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8ca3c8">
+    <tspan class="pdot" fill="#63f8c6">●</tspan>  github.com/akshay-sharma062  ·  akshay.ku.sharma.062@gmail.com  <tspan class="pdot" fill="#af8bff">●</tspan>
+  </text>
+</svg>
+

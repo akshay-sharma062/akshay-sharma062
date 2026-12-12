@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="372" viewBox="0 0 960 372" role="img" aria-label="Akshay Kumar Sharma - 3D Animated Tech Stack Matrix">
+  <title>Tech Stack — 3D Animated Keycap Matrix</title>
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18"/>
+      <stop offset="50%" stop-color="#0c1528"/>
+      <stop offset="100%" stop-color="#11122e"/>
+    </linearGradient>
+    <linearGradient id="tsBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="tsGlow" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#070c18" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    @keyframes keyWave {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .k0 { animation: keyWave 3.2s ease-in-out 0.00s infinite; }
+.k1 { animation: keyWave 3.2s ease-in-out 0.16s infinite; }
+.k2 { animation: keyWave 3.2s ease-in-out 0.32s infinite; }
+.k3 { animation: keyWave 3.2s ease-in-out 0.48s infinite; }
+.k4 { animation: keyWave 3.2s ease-in-out 0.64s infinite; }
+.k5 { animation: keyWave 3.2s ease-in-out 0.80s infinite; }
+.k6 { animation: keyWave 3.2s ease-in-out 0.24s infinite; }
+.k7 { animation: keyWave 3.2s ease-in-out 0.40s infinite; }
+.k8 { animation: keyWave 3.2s ease-in-out 0.56s infinite; }
+.k9 { animation: keyWave 3.2s ease-in-out 0.72s infinite; }
+.k10 { animation: keyWave 3.2s ease-in-out 0.88s infinite; }
+.k11 { animation: keyWave 3.2s ease-in-out 1.04s infinite; }
+.k12 { animation: keyWave 3.2s ease-in-out 0.48s infinite; }
+.k13 { animation: keyWave 3.2s ease-in-out 0.64s infinite; }
+.k14 { animation: keyWave 3.2s ease-in-out 0.80s infinite; }
+.k15 { animation: keyWave 3.2s ease-in-out 0.96s infinite; }
+.k16 { animation: keyWave 3.2s ease-in-out 1.12s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      g[class^="k"] { animation: none !important; }
+    }
+  </style>
+
+  <!-- Card Background -->
+  <rect width="960" height="372" rx="20" fill="url(#tsBg)" stroke="url(#tsBorder)" stroke-width="1.4"/>
+  <rect width="960" height="372" rx="20" fill="url(#tsGlow)"/>
+
+  <!-- Header -->
+  <text x="42" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#63f8c6">&gt; TECH_STACK.3D</text>
+  <text x="174" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#7c93b8">// 17 tools · wave-floating 3D keycap matrix</text>
+  <line x1="42" y1="54" x2="918" y2="54" stroke="#63f8c6" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- 3D Floating Keys -->
+  
+    <g transform="translate(59.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k0">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#591a0d"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#8f3018"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#ff7b54" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#ff7b54" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#ff7b54" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">HTML5</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#ff7b54" opacity="0.9">Markup</text>
+      </g>
+    </g>
+    <g transform="translate(203.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k1">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#0b3552"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#14587e"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#38bdf8" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#38bdf8" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">CSS3</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#38bdf8" opacity="0.9">Styles</text>
+      </g>
+    </g>
+    <g transform="translate(347.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k2">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#5c4209"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#8a6814"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#ffd166" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#ffd166" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#ffd166" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">JS</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#ffd166" opacity="0.9">ES6+</text>
+      </g>
+    </g>
+    <g transform="translate(491.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k3">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#102e5c"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#1d4f91"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#60a5fa" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#60a5fa" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#60a5fa" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">TS</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#60a5fa" opacity="0.9">Typed</text>
+      </g>
+    </g>
+    <g transform="translate(635.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k4">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#0b3d35"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#146b5c"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#63f8c6" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#63f8c6" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#63f8c6" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">React</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#63f8c6" opacity="0.9">UI Lib</text>
+      </g>
+    </g>
+    <g transform="translate(779.0, 82.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k5">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#1f2937"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#4b5563"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#e2e8f0" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#e2e8f0" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#e2e8f0" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Next.js</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#e2e8f0" opacity="0.9">Fullstack</text>
+      </g>
+    </g>
+    <g transform="translate(59.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k6">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#083a47"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#0e6175"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#22d3ee" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#22d3ee" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#22d3ee" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Tailwind</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#22d3ee" opacity="0.9">CSS</text>
+      </g>
+    </g>
+    <g transform="translate(203.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k7">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#0e3d2a"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#196949"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#6ee7b7" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#6ee7b7" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#6ee7b7" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Node.js</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#6ee7b7" opacity="0.9">Runtime</text>
+      </g>
+    </g>
+    <g transform="translate(347.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k8">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#1e293b"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#475569"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#cbd5e1" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#cbd5e1" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#cbd5e1" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Express</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#cbd5e1" opacity="0.9">API</text>
+      </g>
+    </g>
+    <g transform="translate(491.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k9">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#0f3d20"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#1a6635"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#4ade80" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#4ade80" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#4ade80" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">MongoDB</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#4ade80" opacity="0.9">NoSQL</text>
+      </g>
+    </g>
+    <g transform="translate(635.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k10">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#103954"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#1f5f87"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#7dd3fc" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#7dd3fc" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#7dd3fc" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">MySQL</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#7dd3fc" opacity="0.9">SQL</text>
+      </g>
+    </g>
+    <g transform="translate(779.0, 174.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k11">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#4c3b08"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#7c6210"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#facc15" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#facc15" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#facc15" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Python</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#facc15" opacity="0.9">Lang</text>
+      </g>
+    </g>
+    <g transform="translate(131.0, 266.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k12">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#522209"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#853c12"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#fb923c" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#fb923c" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#fb923c" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Java</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#fb923c" opacity="0.9">OOP</text>
+      </g>
+    </g>
+    <g transform="translate(275.0, 266.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k13">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#2b195c"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#4e2e99"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#a78bfa" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#a78bfa" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#a78bfa" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">C++</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#a78bfa" opacity="0.9">DSA</text>
+      </g>
+    </g>
+    <g transform="translate(419.0, 266.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k14">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#521515"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#852525"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#f87171" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#f87171" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#f87171" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Git</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#f87171" opacity="0.9">VCS</text>
+      </g>
+    </g>
+    <g transform="translate(563.0, 266.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k15">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#4d410b"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#806e14"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#fde047" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#fde047" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#fde047" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Linux</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#fde047" opacity="0.9">OS</text>
+      </g>
+    </g>
+    <g transform="translate(707.0, 266.0)">
+      <!-- Ground Shadow -->
+      <rect x="6" y="20" width="122" height="66" rx="12" fill="#03060e" opacity="0.58"/>
+      <g class="k16">
+        <!-- Right 3D extrusion face -->
+        <polygon points="122,10 128,22 128,74 122,62" fill="#521220"/>
+        <!-- Bottom 3D extrusion face -->
+        <polygon points="8,66 116,66 126,78 14,78" fill="#852035"/>
+        <!-- Main 3D Top Bevel Face -->
+        <rect x="0" y="0" width="122" height="66" rx="12" fill="#101d35" stroke="#fb7185" stroke-opacity="0.58" stroke-width="1.3"/>
+        <!-- Inner glowing accent strip -->
+        <rect x="14" y="10" width="28" height="3.5" rx="2" fill="#fb7185" opacity="0.92"/>
+        <!-- Specular corner dot -->
+        <circle cx="108" cy="12" r="2.5" fill="#fb7185" opacity="0.8"/>
+        <!-- Tech Label -->
+        <text x="61" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#f3f7ff">Postman</text>
+        <text x="61" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#fb7185" opacity="0.9">API Test</text>
+      </g>
+    </g>
+
+  <!-- Subtle bottom status line -->
+  <text x="480" y="355" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#7c93b8">
+    Frontend <tspan fill="#63f8c6">●</tspan>  Backend &amp; DB <tspan fill="#af8bff">●</tspan>  Languages &amp; Tools <tspan fill="#38bdf8">●</tspan>
+  </text>
+</svg>

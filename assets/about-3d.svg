@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-label="About Akshay Kumar Sharma - 3D Terminal">
+  <title>About Akshay — 3D Glass Terminal</title>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1529"/>
+      <stop offset="100%" stop-color="#111633"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#af8bff" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#63f8c6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#63f8c6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#63f8c6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="6" y="4" width="942" height="198" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes scanMove {
+      0% { transform: translateY(-48px); }
+      100% { transform: translateY(210px); }
+    }
+    @keyframes bob1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes bob2 {
+      0%, 100% { transform: translateY(-3px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes bob3 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .scanline { animation: scanMove 4.5s linear infinite; }
+    .b1 { animation: bob1 3.6s ease-in-out infinite; }
+    .b2 { animation: bob2 4.1s ease-in-out infinite; }
+    .b3 { animation: bob3 3.9s ease-in-out infinite; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .scanline, .b1, .b2, .b3, .cur { animation: none; }
+    }
+  </style>
+
+  <!-- 3D Extruded Back Depth Plates -->
+  <rect x="16" y="16" width="942" height="198" rx="18" fill="#070a18" opacity="0.9"/>
+  <rect x="11" y="10" width="942" height="198" rx="18" fill="#171e42" opacity="0.85"/>
+
+  <!-- Main Glass Card -->
+  <rect x="6" y="4" width="942" height="198" rx="18" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.4"/>
+
+  <g clip-path="url(#termClip)">
+    <!-- Subtle Scanline Shimmer -->
+    <rect class="scanline" x="6" y="0" width="942" height="44" fill="url(#scan)"/>
+
+    <!-- Header Bar -->
+    <rect x="6" y="4" width="942" height="36" fill="#0e1a33" fill-opacity="0.92"/>
+    <line x1="6" y1="40" x2="948" y2="40" stroke="#63f8c6" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="28" cy="22" r="5.5" fill="#ff5f57"/>
+    <circle cx="48" cy="22" r="5.5" fill="#febc2e"/>
+    <circle cx="68" cy="22" r="5.5" fill="#28c840"/>
+    <text x="477" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#8ca3c8">akshay@dev: ~/about.json — 3D Interactive Card</text>
+
+    <!-- JSON Code Content -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
+      <text x="34" y="72" fill="#8ca3c8">{</text>
+      <text x="54" y="96"><tspan fill="#63f8c6">"name"</tspan><tspan fill="#8ca3c8">: </tspan><tspan fill="#f3f7ff">"Akshay Kumar Sharma"</tspan><tspan fill="#8ca3c8">,</tspan></text>
+      <text x="54" y="120"><tspan fill="#63f8c6">"role"</tspan><tspan fill="#8ca3c8">: </tspan><tspan fill="#cbb2ff">"Full Stack Developer"</tspan><tspan fill="#8ca3c8">,</tspan></text>
+      <text x="54" y="144"><tspan fill="#63f8c6">"focus"</tspan><tspan fill="#8ca3c8">: [</tspan><tspan fill="#7dd3fc">"React"</tspan><tspan fill="#8ca3c8">, </tspan><tspan fill="#7dd3fc">"Next.js"</tspan><tspan fill="#8ca3c8">, </tspan><tspan fill="#7dd3fc">"Node.js"</tspan><tspan fill="#8ca3c8">],</tspan></text>
+      <text x="54" y="168"><tspan fill="#63f8c6">"offDuty"</tspan><tspan fill="#8ca3c8">: </tspan><tspan fill="#ffd166">"Gaming &amp; Building Cool Stuff"</tspan></text>
+      <text x="34" y="190" fill="#8ca3c8">}</text>
+      <rect class="cur" x="50" y="177" width="8" height="15" rx="1" fill="#63f8c6"/>
+    </g>
+
+    <!-- Right Side Floating 3D Mini-Badge Cards -->
+    <g transform="translate(640, 56)">
+      <!-- Badge 1 -->
+      <g class="b1" transform="translate(0, 0)">
+        <rect x="4" y="5" width="276" height="36" rx="10" fill="#060c1a"/>
+        <rect x="0" y="0" width="276" height="36" rx="10" fill="#112642" stroke="#63f8c6" stroke-opacity="0.5"/>
+        <circle cx="20" cy="18" r="5" fill="#63f8c6"/>
+        <text x="34" y="23" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#e6fff6">Modern Full-Stack Web Apps</text>
+      </g>
+
+      <!-- Badge 2 -->
+      <g class="b2" transform="translate(0, 48)">
+        <rect x="4" y="5" width="276" height="36" rx="10" fill="#060c1a"/>
+        <rect x="0" y="0" width="276" height="36" rx="10" fill="#1c1942" stroke="#af8bff" stroke-opacity="0.55"/>
+        <circle cx="20" cy="18" r="5" fill="#af8bff"/>
+        <text x="34" y="23" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#eee5ff">Gamer · Problem Solver</text>
+      </g>
+
+      <!-- Badge 3 -->
+      <g class="b3" transform="translate(0, 96)">
+        <rect x="4" y="5" width="276" height="36" rx="10" fill="#060c1a"/>
+        <rect x="0" y="0" width="276" height="36" rx="10" fill="#0d233d" stroke="#38bdf8" stroke-opacity="0.5"/>
+        <circle cx="20" cy="18" r="5" fill="#38bdf8"/>
+        <text x="34" y="23" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#dff4ff">Open to Collabs &amp; Projects</text>
+      </g>
+    </g>
+  </g>
+</svg>
+
