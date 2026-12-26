@@ -45,11 +45,11 @@
   <!-- Summary Stat Pills (Top Right) -->
   <g transform="translate(612, 21)">
     <rect x="0" y="0" width="102" height="24" rx="12" fill="#0f233a" stroke="#63f8c6" stroke-opacity="0.45"/>
-    <text x="51" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#63f8c6">207 total</text>
+    <text x="51" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#63f8c6">210 total</text>
   </g>
   <g transform="translate(722, 21)">
     <rect x="0" y="0" width="96" height="24" rx="12" fill="#1b1840" stroke="#af8bff" stroke-opacity="0.48"/>
-    <text x="48" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#d4c2ff">71 days</text>
+    <text x="48" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#d4c2ff">72 days</text>
   </g>
   <g transform="translate(826, 21)">
     <rect x="0" y="0" width="92" height="24" rx="12" fill="#0f2438" stroke="#38bdf8" stroke-opacity="0.45"/>
@@ -64,7 +64,7 @@
 <g class=""><polygon points="798.7,156.0 807.1,159.6 807.1,164.6 798.7,161.0" fill="#0d1628"/><polygon points="807.1,159.6 815.5,156.0 815.5,161.0 807.1,164.6" fill="#09101f"/><polygon points="807.1,152.4 815.5,156.0 807.1,159.6 798.7,156.0" fill="#17253e"/></g>
 <g class=""><polygon points="815.9,164.2 824.3,167.7 824.3,172.7 815.9,169.2" fill="#0d1628"/><polygon points="824.3,167.7 832.7,164.2 832.7,169.2 824.3,172.7" fill="#09101f"/><polygon points="824.3,160.6 832.7,164.2 824.3,167.7 815.9,164.2" fill="#17253e"/></g>
 <g class=""><polygon points="833.1,172.3 841.5,175.9 841.5,180.9 833.1,177.3" fill="#0d1628"/><polygon points="841.5,175.9 849.9,172.3 849.9,177.3 841.5,180.9" fill="#09101f"/><polygon points="841.5,168.7 849.9,172.3 841.5,175.9 833.1,172.3" fill="#17253e"/></g>
-<g class=""><polygon points="850.3,180.5 858.7,184.0 858.7,189.0 850.3,185.5" fill="#0d1628"/><polygon points="858.7,184.0 867.1,180.5 867.1,185.5 858.7,189.0" fill="#09101f"/><polygon points="858.7,176.9 867.1,180.5 858.7,184.0 850.3,180.5" fill="#17253e"/></g>
+<g class=""><polygon points="850.3,169.5 858.7,173.0 858.7,189.0 850.3,185.5" fill="#0d4a43"/><polygon points="858.7,173.0 867.1,169.5 867.1,185.5 858.7,189.0" fill="#08332f"/><polygon points="858.7,165.9 867.1,169.5 858.7,173.0 850.3,169.5" fill="#166f62"/></g>
 <g class=""><polygon points="730.6,123.1 739.0,126.7 739.0,142.7 730.6,139.1" fill="#0d4a43"/><polygon points="739.0,126.7 747.4,123.1 747.4,139.1 739.0,142.7" fill="#08332f"/><polygon points="739.0,119.5 747.4,123.1 739.0,126.7 730.6,123.1" fill="#166f62"/></g>
 <g class=""><polygon points="747.8,131.3 756.2,134.8 756.2,150.8 747.8,147.3" fill="#0d4a43"/><polygon points="756.2,134.8 764.6,131.3 764.6,147.3 756.2,150.8" fill="#08332f"/><polygon points="756.2,127.7 764.6,131.3 756.2,134.8 747.8,131.3" fill="#166f62"/></g>
 <g class=""><polygon points="765.0,150.4 773.4,154.0 773.4,159.0 765.0,155.4" fill="#0d1628"/><polygon points="773.4,154.0 781.8,150.4 781.8,155.4 773.4,159.0" fill="#09101f"/><polygon points="773.4,146.8 781.8,150.4 773.4,154.0 765.0,150.4" fill="#17253e"/></g>
